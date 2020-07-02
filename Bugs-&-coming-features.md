@@ -1,7 +1,5 @@
 # Bugs
 Here's a list of bugs that have been found and will be fixed soon:
-* Notifications are not automatically refreshed.
-* Refreshing takes a long time (fixed in develop)
 * `npm start` does not work last time I checked. `npm run server` works just fine.
 * More bugs can be reported in the [issues](https://github.com/jordy-u/MMM-Discourse-notifications/issues)
 
