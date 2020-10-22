@@ -1,3 +1,6 @@
+# Status
+This project is abandoned for now. I would like to improve it, which is on my planning since the beginning of the summer (2020). So I am not sure if it will ever happen.
+
 # Bugs
 Here's a list of bugs that have been found and will be fixed soon:
 * `npm start` does not work last time I checked. `npm run server` works just fine.
