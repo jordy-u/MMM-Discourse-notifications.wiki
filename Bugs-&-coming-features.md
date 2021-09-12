@@ -3,7 +3,6 @@ This project is abandoned for now. I would like to improve it, which is on my pl
 
 # Bugs
 Here's a list of bugs that have been found and will be fixed soon:
-* `npm start` does not work last time I checked. `npm run server` works just fine.
 * The application writes debug numbers to the terminal, but debug messages are meaningless and should be removed.
 * More bugs can be reported in the [issues](https://github.com/jordy-u/MMM-Discourse-notifications/issues)
 
